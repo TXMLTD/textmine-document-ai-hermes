@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "textmine-document-ai",
+  "version": "0.1.0",
+  "description": "Find the passage that answers a question, read pasted CSV or embed one excerpt. Free TextMine preview in Sweden. Requires Microsoft sign-in.",
+  "author": {
+    "name": "TextMine",
+    "url": "https://textmine.com"
+  },
+  "homepage": "https://documents.textmine.com/plugins",
+  "license": "UNLICENSED",
+  "keywords": [
+    "documents",
+    "rerank",
+    "csv",
+    "embeddings",
+    "textmine"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "textmine-eu": {
+          "trust": "untrusted",
+          "timeout": 60
+        }
+      }
+    }
+  }
+}

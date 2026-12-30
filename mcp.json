@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "textmine-eu": {
+      "type": "streamable-http",
+      "url": "https://eu.documents.textmine.com/mcp"
+    }
+  }
+}
