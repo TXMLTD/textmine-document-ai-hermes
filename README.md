@@ -2,6 +2,14 @@
 
 Find the sentence that answers a question, preserve a CSV as ordered rows or check the dimensions of a search embedding. Use a short, non-sensitive selection you have permission to send to Sweden. The service operates independently of the TextMine platform. It cannot open a workspace, Vault, DataCase or local files.
 
+**The Hermes plugin is free.** It uses Microsoft sign-in. You can skip the API key steps below if you only need the three preview tools.
+
+## Get an API key for your own workflow
+
+[Get a prepaid API key](https://documents.textmine.com/credits) for Sweden Central or East US. Sign in with a personal or work Microsoft account, buy a one-time US$10 pack plus applicable tax through Stripe, then choose **Create API key**. No Azure subscription is required.
+
+Use this key with the [regional HTTP API](https://documents.textmine.com/guide), n8n or Dify. A prepaid balance is separate from the free Hermes allowance. It does not raise the plugin’s limits. Keep the key in your application’s secret store and out of Hermes prompts, plugin files and OAuth settings.
+
 ## Install the portable plugin
 
 Use an up-to-date Hermes terminal with portable Agent Plugin and remote MCP support. This is a direct repository install. It is separate from the reviewed Hermes catalogue. Read the four files before you approve installation. For a fixed release add `--ref` followed by the full commit SHA to the install command.

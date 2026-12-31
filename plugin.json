@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "textmine-document-ai",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find the passage that answers a question, read pasted CSV or embed one excerpt. Free TextMine preview in Sweden. Requires Microsoft sign-in.",
   "author": {
     "name": "TextMine",
